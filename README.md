@@ -3,10 +3,7 @@
 <img src="https://i.ibb.co/x8CSNjnY/Untitled137-20261227002532.png" alt="Project screenshot" align="right" width="350" />
 
 ・・・・・ ━━━╋
-loki laufeyson. don't play with me about loki or i will jump at you literally ‿‿‿‿ don't take my insult and jokes personally, that's just my default setting
-
-deadlock fandom interact
-i also play marvel rivals
+loki laufeyson. everyone whom defy me will die ‿‿‿‿ #killedmymother ・ #iamadopted ・  #killedbothofmydads ・ #killedthorsfriendstooprobably ・ #attemptedtokillmybrother ・ #attemptedtowipeoutarace ・ #isallpowerful ・ #thebetterbrother ・
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=yourhumbleking&label=𖥔&color=81998D&style=flat" alt="Profile Views" />
@@ -23,7 +20,7 @@ my fat ugly unworthy brother 𝘁hor
 <br>
 (click for his gh)
 <br>
-          <a href="github.com/thehailmary">
+          <a href="https://github.com/thehailmary">
           <img width="200" src="https://i.ibb.co/1fkPMPGp/Untitled137-20261227010654.png" alt="myaccount">
         </a>
 </details>
@@ -36,3 +33,12 @@ my fat ugly unworthy brother 𝘁hor
 <div align="center">
   <img src="https://i.ibb.co/S4ZwmnHZ/Untitled137-20261227012300.png" width="150" alt="bruhwhatisthis">
 </div>
+
+deadlock interact
+・TMNT interact
+・valorant interact
+・dota 2 interact
+・r*ssians dni
+・marvel obviously interact
+・dankyjaboo fan Iwill kiss youon your fat gay lips
+
