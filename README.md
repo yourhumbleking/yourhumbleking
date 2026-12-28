@@ -3,7 +3,7 @@
 <img src="https://i.ibb.co/x8CSNjnY/Untitled137-20261227002532.png" alt="Project screenshot" align="right" width="350" />
 
 ・・・・・ ━━━╋
-loki laufeyson. everyone whom defy me will die ‿‿‿‿ #killedmymother ・ #iamadopted ・  #killedbothofmydads ・ #killedthorsfriendstooprobably ・ #attemptedtokillmybrother ・ #attemptedtowipeoutarace ・ #isallpowerful ・ #thebetterbrother ・
+loki laufeyson. everyone whom defy me will die ‿‿‿‿ #killedmymother ・ #iamadopted ・  #killedbothofmydads ・ #killedthorsfriendstooprobably ・ #attemptedtokillmybrother ・ #attemptedtowipeoutarace ・ #isallpowerful ・ #thebetterbrother ・ (if I'm asleep there's like 50% I'm not actually afk, interact freely.)
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=yourhumbleking&label=𖥔&color=81998D&style=flat" alt="Profile Views" />
@@ -16,7 +16,7 @@ loki laufeyson. everyone whom defy me will die ‿‿‿‿ #killedmymother ・ 
 <details>
 <summary>mᥲde ᑲy</summary>
   <br>
-my fat ugly unworthy brother 𝘁hor
+my fat ugly unworthy brother 𝘁hor whom demands credit, that fool
 <br>
 (click for his gh)
 <br>
